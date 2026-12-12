@@ -20,9 +20,9 @@ info:
        
   models:
     - model: |
-        <a href="https://commons.wikimedia.org/wiki/File:Ethernet_Type_II_Frame_format.svg#/media/File:Ethernet_Type_II_Frame_format.svg"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Ethernet_Type_II_Frame_format.svg/1200px-Ethernet_Type_II_Frame_format.svg.png" alt="Ethernet Type II Frame format.svg"></a><br>Public Domain, <a href="https://commons.wikimedia.org/w/index.php?curid=1546835">Link</a>
+        <a href="https://commons.wikimedia.org/wiki/File:Ethernet_Type_II_Frame_format.svg#/media/File:Ethernet_Type_II_Frame_format.svg"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Ethernet_Type_II_Frame_format.svg/1280px-Ethernet_Type_II_Frame_format.svg.png" alt="Ethernet Type II Frame format.svg"></a><br>Public Domain, <a href="https://commons.wikimedia.org/w/index.php?curid=1546835">Link</a>
         <br>
-        <a title="Self-made, Public domain, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Ethernet_frame.svg"><img width="512" alt="Ethernet frame" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Ethernet_frame.svg/512px-Ethernet_frame.svg.png"></a>
+        <a title="Self-made, Public domain, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Ethernet_frame.svg"><img width="512" alt="Ethernet frame" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Ethernet_frame.svg/1280px-Ethernet_frame.svg.png"></a>
       title: "A Link Layer Ethernet Frame Encapsulating a Packet"
       questions: 
         - "These packets are comprised of individual bits, so that a receiver observes a stream of ones and zeros.  How can we be sure we're reading from the start of a message, and that we didn't start listening in the middle?"
@@ -51,13 +51,13 @@ info:
       questions: 
         - "How often does this CRC execute while a packet transits from a source to a destination across multiple hops?"
         - "In addition to the CRC, a final check is made by the receiver at a higher layer of the network stack.  Why might this extra check occur?"
-        - "CRC can be used to <a href=\"https://www.drdobbs.com/an-algorithm-for-error-correcting-cyclic/184401662\">correct</a> single bit errors.  What types of bit errors can the CRC detect, even if it cannot correct them?"
+        - "CRC can be used to <a href=\"https://web.archive.org/web/20250609190055/https://www.drdobbs.com/an-algorithm-for-error-correcting-cyclic/184401662\">correct</a> single bit errors.  What types of bit errors can the CRC detect, even if it cannot correct them?"
         - "The resulting encoding can be thought of as a remainder.  In your own words, what is the relationship between the remainder, the input, and the polynomial coefficient bits?"
     - model: |
         <div>
         <img src="https://wiki.wireshark.org/uploads/__moin_import__/attachments/AddressResolutionProtocol/arp.png" alt="Wireshark ARP Trace">
         <br>
-        <a title="Geek2003, CC BY-SA 3.0 &lt;https://creativecommons.org/licenses/by-sa/3.0&gt;, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:2550T-PWR-Front.jpg"><img width="512" alt="2550T-PWR-Front" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/2550T-PWR-Front.jpg/512px-2550T-PWR-Front.jpg"></a>
+        <a title="Geek2003, CC BY-SA 3.0 &lt;https://creativecommons.org/licenses/by-sa/3.0&gt;, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:2550T-PWR-Front.jpg"><img width="512" alt="2550T-PWR-Front" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/2550T-PWR-Front.jpg/1280px-2550T-PWR-Front.jpg"></a>
         </div>
       title: "The ARP Protocol"
       questions: 

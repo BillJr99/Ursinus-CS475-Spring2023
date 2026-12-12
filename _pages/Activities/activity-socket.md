@@ -19,14 +19,14 @@ info:
         - "What port number does your server socket use, and what port should your client use to connect?"
         - "How do we free up the primary server socket port for subsequent connections, so that they can be handled simultaneously?"
       embed: |
-        <iframe height="400px" width="100%" src="https://repl.it/@BillJr99/ThreadedSocketClientExample?lite=true" scrolling="no" frameborder="no" allowtransparency="true" allowfullscreen="true" sandbox="allow-forms allow-pointer-lock allow-popups allow-same-origin allow-scripts allow-modals"></iframe>  
+        (the embedded Repl.it example is no longer available)
         <br>
-        <iframe height="400px" width="100%" src="https://repl.it/@BillJr99/ThreadedSocketServerExample?lite=true" scrolling="no" frameborder="no" allowtransparency="true" allowfullscreen="true" sandbox="allow-forms allow-pointer-lock allow-popups allow-same-origin allow-scripts allow-modals"></iframe>          
+        (the embedded Repl.it example is no longer available)
     - model: |
         <div>
-        <iframe height="400px" width="100%" src="https://repl.it/@BillJr99/MultiThreadedSocketClientExample?lite=true" scrolling="no" frameborder="no" allowtransparency="true" allowfullscreen="true" sandbox="allow-forms allow-pointer-lock allow-popups allow-same-origin allow-scripts allow-modals"></iframe>  
+        (the embedded Repl.it example is no longer available)
         <br>
-        <iframe height="400px" width="100%" src="https://repl.it/@BillJr99/MultiThreadedSocketServerExample?lite=true" scrolling="no" frameborder="no" allowtransparency="true" allowfullscreen="true" sandbox="allow-forms allow-pointer-lock allow-popups allow-same-origin allow-scripts allow-modals"></iframe>         
+        (the embedded Repl.it example is no longer available)
         </div>
       title: "Multithreaded TCP Socket Programming"
       questions: 
@@ -34,9 +34,9 @@ info:
         - "Suppose you have multiple concurrent chat connections, but only one <code>System.in</code> standard input stream.  How might you determine which socket should send each line that the user types in?"
     - model: |
         <div>
-        <iframe height="400px" width="100%" src="https://repl.it/@BillJr99/PythonClientSocket?lite=true" scrolling="no" frameborder="no" allowtransparency="true" allowfullscreen="true" sandbox="allow-forms allow-pointer-lock allow-popups allow-same-origin allow-scripts allow-modals"></iframe>  
+        (the embedded Repl.it example is no longer available)
         <br>
-        <iframe height="400px" width="100%" src="https://repl.it/@BillJr99/PythonServerSocket?lite=true" scrolling="no" frameborder="no" allowtransparency="true" allowfullscreen="true" sandbox="allow-forms allow-pointer-lock allow-popups allow-same-origin allow-scripts allow-modals"></iframe>         
+        (the embedded Repl.it example is no longer available)
         </div>
       title: "TCP Socket Programming with Python"
       questions: 
